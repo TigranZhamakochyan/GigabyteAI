@@ -40,4 +40,3 @@ python3 -m pip install -r requirements.txt
 - The notebook uses Iowa as the common study area for Tasks 1, 2, and 4.
 - Task 3 analyzes the 2019 Iowa flooding window.
 - The model is designed as a strong, interpretable baseline under hackathon time pressure.
-- Before submission, run the notebook once end-to-end in the final environment and copy the final metrics into the team-written PDF report.
