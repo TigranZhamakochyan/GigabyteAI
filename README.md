@@ -81,10 +81,5 @@ After a successful run, the notebook produces:
 ## Current Limitations
 
 - The project is strongest on Tasks 1 and 2, where the analysis is most direct and defensible
-- Task 3 includes fallback logic that simulates anomaly values when the live service does not return enough data, so that section should be presented carefully
-- Task 4 is a solid baseline, but it is more Iowa-specific than CONUS-generalizable in its current form
-- The evaluation in Task 4 uses a random split from features constructed with historical information up to 2022 and labels from 2023, so it should be described as a baseline benchmark rather than a final operational model
-
-## Submission Note
-
-If this repository is used for final submission, the best practice is to rerun the notebook once in the final environment, confirm that all figures are regenerated cleanly, and then sync the final metrics and screenshots into the written report.
+- Task 3 includes fallback logic that simulates anomaly values when the live service does not return enough data
+- Task 4 is a strong baseline, but it is more Iowa-specific than CONUS-generalizable in its current form
